@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">App_Service_Basic</string>
+    <string name="tipo">Tipo</string>
+    <string name="monto">Monto</string>
+    <string name="fecha">Fecha</string>
+    <string name="guardar">Guardar</string>
+</resources>

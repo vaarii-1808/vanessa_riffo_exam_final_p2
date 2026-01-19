@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">App_Service_Basic</string>
+    <string name="agregar">Add reading</string>
+    <string name="guardar">Save</string>
+    <string name="monto">Amount</string>
+    <string name="fecha">Date</string>
+</resources>
